@@ -9,10 +9,7 @@ Manual trigger → Condition on amount → Auto record, or Approval then record
 1. **Manually trigger a flow**: The employee enters the claim details.
 2. **Condition**: The flow checks whether the amount is under the approval limit.
 3. **Under the limit (True)**: The claim is added to Excel with the status `Auto Approved`.
-4. **At or above the limit (False)**: The flow sends an approval request and waits for the decision. The claim is then added to Excel as `Approved` or `Rejected`.
-
-![Expense Approval flow](img/ExpenseApprovalFlow.png)
-
+4. **At or above the limit (False)**: The flow sends an approval request and waits for the decision. The claim is then added to Excel.
 ## 📝 Flow Inputs
 
 | Input | Type | Description |
