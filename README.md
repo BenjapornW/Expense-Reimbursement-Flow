@@ -80,11 +80,9 @@ Manual trigger → Claim ID → Approval Status variable → Condition on amount
 ## 🩺 Troubleshooting
 
 - **Row added before the approval:** Use **Start and wait for an approval**, which pauses until the approver responds.
-- **Rejected claims shown as approved:** Check that Condition 1 uses the approval Outcome and that the Status is mapped from the variable in every branch.
 - **Table not found:** Make sure the range is formatted as a table.
 - **Date format error:** Enter dates as YYYY-MM-DD.
-- **Approval not received:** Check the approver email address and the junk folder.
-- **Greyed out actions in a run:** Actions on branches that did not run are skipped, which is expected.
+- **Approval not received:** Check the approvals section in Power Automate
 
 ## 🚀 Future Improvements
 
