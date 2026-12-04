@@ -1,7 +1,7 @@
 # 💳 Expense Approval Flow
 
 A Power Automate flow for staff expense claims. An employee enters their claim details, and the flow checks the amount. Small claims are recorded in Excel straight away, and larger claims wait for an approver's decision before being recorded as Approved or Rejected.
-
+![Expense Approval flow](img/flow.png)
 ## 🔄 How It Works
 
 Manual trigger → Condition on amount → Auto record, or Approval then record
