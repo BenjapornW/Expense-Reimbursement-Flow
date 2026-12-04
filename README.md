@@ -19,8 +19,6 @@ Manual trigger → Claim ID → Approval Status variable → Condition on amount
    - **Approved**: Approval Status is set to `Approved` and the claim is added to the Claim Table.
    - **Rejected**: Approval Status is set to `Rejected` and the claim is added to the Claim Table.
 
-![Expense Approval flow](img/flow.png)
-
 ## 📝 Flow Inputs
 
 | Input | Type | Description |
